@@ -1,6 +1,6 @@
-Welcome to the Tako wiki!
+Welcome to the Koko wiki!
 
-Tako live link _(coming soon!)_
+Koko live link _(coming soon!)_
 
 * [Background and Overview](https://github.com/stella-kang/Tako/wiki/Background-and-Overview)
 * [Functionality and MVPs](https://github.com/stella-kang/Tako/wiki/Functionality-and-MVPs)
