@@ -10,4 +10,4 @@
 - Redux
 
 ## Technical Challenges
-- Animations for the mental health buddy
+- Animations for Koko
