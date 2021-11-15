@@ -11,6 +11,7 @@
 
 ### November 16
 * Design Koko and begin CSS styling for Koko and overall app
+* Popup modals
 
 ### November 17
 * Finalize overall design of app to ensure that components are fluidly working together on a single page
@@ -28,6 +29,7 @@
 ### November 16
 * Begin building frontend components for Mood Tracking
 * Begging build frontend functionality for Mood Tracking
+* Popup modals
 
 ### November 17
 * Finalize overall design of app to ensure that components are fluidly working together on a single page
