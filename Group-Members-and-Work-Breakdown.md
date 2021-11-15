@@ -36,29 +36,30 @@
 
 ### November 14 
 * Setup MongoDB and connect it to the backend
+* Setup initial folder structure for backend
+* Initial setup for User Auth backend
 
 ### November 15
-* Link frontend goals functionality to the back end
-* Finalize styling for Goals
+* Begin CRUD for journaling and goals
+* Backend routing
 
 ### November 16
-* Begin building frontend components for Mood Tracking
-* Begging build frontend functionality for Mood Tracking
+* Adding functionality to avatar
 
 ### November 17
-* Finalize overall design of app to ensure that components are fluidly working together on a single page
 
 ## Mansoo
 ### November 14 
 * Setup MongoDB and connect it to the backend
+* Setup initial folder structure for backend
+* Initial setup for User Auth backend
 
 ### November 15
-* Link frontend goals functionality to the back end
-* Finalize styling for Goals
+* Begin CRUD for journaling and goals
+* Backend routing
 
 ### November 16
-* Begin building frontend components for Mood Tracking
-* Begging build frontend functionality for Mood Tracking
+* Adding functionality to avatar
 
 ### November 17
 * Finalize overall design of app to ensure that components are fluidly working together on a single page
