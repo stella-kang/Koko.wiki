@@ -31,6 +31,7 @@
 
 ### November 17
 * Finalize overall design of app to ensure that components are fluidly working together on a single page
+* Production README.md
 
 ## Emmay
 
