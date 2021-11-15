@@ -1,9 +1,9 @@
 ## Functionality
-__ is a habit building app that encourages users to commit to daily activities geared towards improving mental health habits.
+Koko is a habit building app that encourages users to commit to daily activities geared towards improving mental health habits.
 
 ## MVPs
-* Your Mental Health Buddy
-  * Your Mental Health Buddy will render on every page of the screen, and as the user interacts with the app, they will see their friendship with their Mental Health Buddy increase
+* Koko
+  * Koko will render on every page of the screen, and as the user interacts with the app, they will see their friendship with their Koko increase
 * Daily Mood Tracker
   * Users will be able to document their state of mind per day, and view a visualization of patterns in their mood over time
 * Goal List
