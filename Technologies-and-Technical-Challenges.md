@@ -1,4 +1,4 @@
-## Technologies and Technical Challenges
+## Technologies
 
 ### Backend
 - MongoDB
@@ -8,3 +8,6 @@
 ### Frontend
 - React
 - Redux
+
+## Technical Challenges
+- Animations for the mental health buddy
