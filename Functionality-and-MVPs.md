@@ -1,5 +1,5 @@
 ## Functionality
-__ is a habit building app that encourages users to commit to daily activities geared towards improved mental health habits.
+__ is a habit building app that encourages users to commit to daily activities geared towards improving mental health habits.
 
 ## MVPs
 * Your Mental Health Buddy
