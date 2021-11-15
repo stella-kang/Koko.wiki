@@ -1,10 +1,10 @@
 ## Technologies and Technical Challenges
 
-# Backend
+### Backend
 - MongoDB
 - Express
 - Node.js
 
-# Frontend
+### Frontend
 - React
 - Redux
