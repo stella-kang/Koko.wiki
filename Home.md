@@ -1,6 +1,6 @@
 Welcome to the Koko wiki!
 
-Koko live link _(coming soon!)_
+[Koko live link](https://koko-the-cat.herokuapp.com/#/)
 
 * [Background and Overview](https://github.com/stella-kang/Tako/wiki/Background-and-Overview)
 * [Functionality and MVPs](https://github.com/stella-kang/Tako/wiki/Functionality-and-MVPs)
