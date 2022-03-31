@@ -28,7 +28,7 @@
 
 ### November 16
 * Begin building frontend components for Mood Tracking
-* Begging build frontend functionality for Mood Tracking
+* Begin build frontend functionality for Mood Tracking
 * Popup modals
 
 ### November 17
